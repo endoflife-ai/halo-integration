@@ -10,7 +10,7 @@
 //   HALO_CLIENT_ID      client id of the Client Credentials application
 //   HALO_CLIENT_SECRET  its client secret
 //   HALO_SCOPE          optional, default "all" (Halo trims the token to the application's permissions)
-//   EOL_API_KEY         endoflife.ai API key (required from 2026-11-16)
+//   EOL_API_KEY         endoflife.ai API key (required)
 //   EOL_API_BASE        optional, default https://api.endoflife.ai
 import fs from 'node:fs';
 import path from 'node:path';
@@ -53,5 +53,5 @@ export function loadConfig(envFile = process.env.HALO_ENV_FILE || path.join(ROOT
 
 // Safe to print: names and presence only, never secret values.
 export function describeConfig(cfg) {
-  return `env file ${cfg.envFile}: base ${cfg.base || '(unset)'}, tenant ${cfg.tenant || '(none)'}, client id ${cfg.clientId ? 'set' : 'MISSING'}, client secret ${cfg.clientSecret ? 'set' : 'MISSING'}, scope ${cfg.scope}, endoflife.ai key ${cfg.eolApiKey ? 'set' : 'not set (required from 2026-11-16; free key at https://endoflife.ai/api#free-key)'}`;
+  return `env file ${cfg.envFile}: base ${cfg.base || '(unset)'}, tenant ${cfg.tenant || '(none)'}, client id ${cfg.clientId ? 'set' : 'MISSING'}, client secret ${cfg.clientSecret ? 'set' : 'MISSING'}, scope ${cfg.scope}, endoflife.ai key ${cfg.eolApiKey ? 'set' : 'MISSING (required; free key at https://endoflife.ai/api#free-key)'}`;
 }

@@ -49,9 +49,8 @@ lists every row, so nothing is hidden.
 - Node.js 22 or newer.
 - A Halo administrator, once, to register an API application and create the
   twelve fields.
-- An endoflife.ai API key. **From 2026-11-16 every request to
-  api.endoflife.ai needs one** (until then keyless requests work at a low
-  daily limit). A free key is issued at
+- An endoflife.ai API key. **Every request to api.endoflife.ai needs
+  one.** A free key is issued at
   https://endoflife.ai/api#free-key and covers a small estate (150 requests
   a day, five components per lookup call). A tenant with a few hundred
   distinct product versions needs a paid key; see https://endoflife.ai/api.
