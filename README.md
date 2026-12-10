@@ -51,9 +51,13 @@ lists every row, so nothing is hidden.
   twelve fields.
 - An endoflife.ai API key. **Every request to api.endoflife.ai needs
   one.** A free key is issued at
-  https://endoflife.ai/api#free-key and covers a small estate (150 requests
-  a day, five components per lookup call). A tenant with a few hundred
-  distinct product versions needs a paid key; see https://endoflife.ai/api.
+  https://endoflife.ai/api#free-key and allows 50 requests a day. Usage
+  is counted in requests, not assets: a run makes one lookup call per five
+  distinct (product, version) pairs and one status call per distinct pair
+  that matched, and assets that share a version cost nothing extra. A free
+  key therefore covers about 40 distinct product versions a day. A tenant
+  with more needs a paid key (Starter allows 10,000 requests a day); see
+  https://endoflife.ai/api.
 
 ## 1. Register the application in Halo
 
