@@ -10,7 +10,7 @@ const UA = 'endoflife-ai-halo-integration/0.1';
 export function keyError(status, hadKey) {
   const e = new Error(hadKey
     ? `endoflife.ai refused the API key (HTTP ${status}). Check EOL_API_KEY in your env file; keys and limits: https://endoflife.ai/api`
-    : `endoflife.ai needs an API key (HTTP ${status}). Get a free key (150 requests a day, no expiry) at https://endoflife.ai/api#free-key and set EOL_API_KEY in your env file.`);
+    : `endoflife.ai needs an API key (HTTP ${status}). Get a free key (50 requests a day, no expiry) at https://endoflife.ai/api#free-key and set EOL_API_KEY in your env file.`);
   e.code = 'EOL_KEY';
   return e;
 }
