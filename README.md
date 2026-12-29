@@ -9,6 +9,14 @@ actively exploited with no fix coming, the vendor source and the day it was
 last verified. Assets past end of life can open a ticket against their
 customer and site, so the upgrade work flows through your normal queue.
 
+## Quick start
+
+1. **Get an endoflife.ai API key.** A free key takes one email address: https://endoflife.ai/api?from=github-halo-integration#free-key
+2. **Connect Halo.** Register an API application in Halo (section 1), copy `halo.env.example` to `halo.env` and fill in the Halo details and your key (section 2), then create the twelve fields (section 4).
+3. **Dry run, then live.** `node sync.mjs --dry-run --report run.json` evaluates every asset and writes nothing; `node sync.mjs --report run.json` writes the fields.
+
+The numbered sections below give each step in full.
+
 Plain Node.js (22 or newer), no packages to install, nothing hosted by
 endoflife.ai touches your Halo. The scripts run where you run them: a
 management server, a scheduled task, a pipeline. They read assets and write
